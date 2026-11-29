@@ -22,6 +22,7 @@
 
 ## 🎵 AI Music Generation
 
+- [RapVideo AI Rap Maker](https://rapvideo.si/rap-maker) - Free online AI rap song, beat, and hip-hop music video maker for creators.
 | Tool | Type | Free Tier | Best For | Link |
 |------|------|-----------|----------|------|
 | **Suno AI** | Text-to-music | Yes (limited) | Full songs, vocals, production-quality output | [suno.com](https://suno.com/invite/@songaifarm) |
