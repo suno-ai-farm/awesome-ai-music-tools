@@ -32,6 +32,7 @@
 | **AIVA** | AI composition | Free tier | Classical, orchestral, film scoring | [aiva.ai](https://aiva.ai) |
 | **Soundraw** | AI beats | Free trial | Producers, background music | [soundraw.io](https://soundraw.io) |
 | **Boomy** | AI music creation | Free tier | Quick songs, NFT music | [boomy.com](https://boomy.com) |
+| **[Flow Music AI](https://flowmusicai.pro/)** | Text-to-music | Not verified | Songs and instrumentals from text prompts or original lyrics; blend styles | [flowmusicai.pro](https://flowmusicai.pro/) |
 
 ### Detailed Comparison: Suno vs Udio
 
