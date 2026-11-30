@@ -32,6 +32,7 @@
 | **AIVA** | AI composition | Free tier | Classical, orchestral, film scoring | [aiva.ai](https://aiva.ai) |
 | **Soundraw** | AI beats | Free trial | Producers, background music | [soundraw.io](https://soundraw.io) |
 | **Boomy** | AI music creation | Free tier | Quick songs, NFT music | [boomy.com](https://boomy.com) |
+| **Make Me Rap** | AI rap & music video | Free preview | Lip-synced hip-hop videos from a photo and lyrics | [makemerap.com](https://makemerap.com) |
 
 ### Detailed Comparison: Suno vs Udio
 
