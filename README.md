@@ -55,6 +55,7 @@
 |------|------|-------|----------|------|
 | **Song AI Farm Lyrics Generator** | Web tool | Yes | Professional lyrics in any language, genre, mood | [songaifarm.com/lyrics-generator](https://www.songaifarm.com/lyrics-generator?utm_source=github&utm_medium=repo&utm_campaign=awesome-ai-music-tools) |
 | **Song AI Farm Melody to Lyrics** | Web tool | Yes | Upload a melody, get lyrics that fit the rhythm | [songaifarm.com/melody-to-lyrics](https://www.songaifarm.com/melody-to-lyrics?utm_source=github&utm_medium=repo&utm_campaign=awesome-ai-music-tools) |
+| **MakeItRap** | Web tool | Free lyrics | Drafting rap bars and verses; optional video creation uses credits | [makeitrap.com/rap-lyrics-generator](https://makeitrap.com/rap-lyrics-generator) |
 | **ChatGPT** | General AI | Yes | Drafting lyrics, brainstorming themes | [chat.openai.com](https://chat.openai.com) |
 | **Claude** | General AI | Yes | Thoughtful, detailed lyrics with structure | [claude.ai](https://claude.ai) |
 | **Gemini** | General AI | Yes | Multilingual lyrics | [gemini.google.com](https://gemini.google.com) |
