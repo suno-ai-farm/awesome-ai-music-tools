@@ -82,6 +82,7 @@
 | **Moises** | Mobile/web | Free tier | Mobile stem separation, practice tracks | [moises.ai](https://moises.ai) |
 | **eMastered** | Web tool | Paid | AI mastering | [emastered.com](https://emastered.com) |
 | **LANDR** | Web tool | Paid | Professional AI mastering | [landr.com](https://landr.com) |
+| **Mixmorrow** | Web tool | Free tier | AI mixing and mastering from a description or a reference song, stem separation | [mixmorrow.com](https://mixmorrow.com/) |
 
 ---
 
