@@ -25,6 +25,7 @@
 | Tool | Type | Free Tier | Best For | Link |
 |------|------|-----------|----------|------|
 | **Suno AI** | Text-to-music | Yes (limited) | Full songs, vocals, production-quality output | [suno.com](https://suno.com/invite/@songaifarm) |
+| **TunedGift** | Text-to-music | Opening preview only | Personalized love songs from a shared story; full song is a one-time purchase | [tunedgift.com](https://tunedgift.com/custom-love-song) |
 | **Udio** | Text-to-music | Yes (limited) | High-fidelity audio, complex arrangements | [udio.com](https://udio.com) |
 | **Google Lyria** | Text-to-music | Limited | Google-powered generation | Google DeepMind |
 | **MusicGen (Meta)** | Open source | Free (run locally) | Developers, custom models | [github.com/facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) |
