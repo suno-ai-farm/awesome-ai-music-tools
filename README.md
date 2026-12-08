@@ -68,6 +68,7 @@
 | **Song AI Farm Song DNA Analyzer** | Web tool | Yes | Full song breakdown — genre, structure, production, AI vs human | [songaifarm.com/song-analyzer](https://www.songaifarm.com/song-analyzer?utm_source=github&utm_medium=repo&utm_campaign=awesome-ai-music-tools) |
 | **Sonic Visualiser** | Desktop | Free | Detailed audio analysis, spectrograms | [sonicvisualiser.org](https://sonicvisualiser.org) |
 | **fma (Free Music Archive)** | Dataset | Free | Research, dataset analysis | [freemusicarchive.org](https://freemusicarchive.org) |
+| **Suno Checker** | Web tool | Yes (3 songs a day) | AI vs human detection, Suno version or Udio estimate, AI intervals | [sunochecker.com](https://sunochecker.com/en/) |
 
 ---
 
@@ -82,6 +83,7 @@
 | **Moises** | Mobile/web | Free tier | Mobile stem separation, practice tracks | [moises.ai](https://moises.ai) |
 | **eMastered** | Web tool | Paid | AI mastering | [emastered.com](https://emastered.com) |
 | **LANDR** | Web tool | Paid | Professional AI mastering | [landr.com](https://landr.com) |
+| **Mixmorrow** | Web tool | Free tier | AI mixing and mastering from a description or a reference song, stem separation | [mixmorrow.com](https://mixmorrow.com/) |
 
 ---
 
