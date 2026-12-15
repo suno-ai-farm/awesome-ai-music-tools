@@ -67,6 +67,7 @@
 |------|------|-------|----------|------|
 | **Song AI Farm Song DNA Analyzer** | Web tool | Yes | Full song breakdown — genre, structure, production, AI vs human | [songaifarm.com/song-analyzer](https://www.songaifarm.com/song-analyzer?utm_source=github&utm_medium=repo&utm_campaign=awesome-ai-music-tools) |
 | **Sonic Visualiser** | Desktop | Free | Detailed audio analysis, spectrograms | [sonicvisualiser.org](https://sonicvisualiser.org) |
+| **AI Song Checker** | Web + MIT CLI | Freemium (2/day free) | Browser 22 kHz FFT spectrogram, C2PA/DAW header inspection, and Suno/Udio AI pre-check | [aisongchecker.me](https://aisongchecker.me) |
 | **fma (Free Music Archive)** | Dataset | Free | Research, dataset analysis | [freemusicarchive.org](https://freemusicarchive.org) |
 
 ---
