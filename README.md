@@ -70,6 +70,7 @@
 | **fma (Free Music Archive)** | Dataset | Free | Research, dataset analysis | [freemusicarchive.org](https://freemusicarchive.org) |
 
 ---
+| **SunoPull Song Analyzer** | Web tool | Free daily | 4D mix & loudness audit, AI cue detection (52-track benchmark, Zenodo DOI: 10.5281/zenodo.25472052) | [sunopull.com/song-analyzer](https://sunopull.com/song-analyzer?utm_source=github&utm_medium=awesome_pr) |
 
 ## 🎚️ Stem Separation & Mastering
 
@@ -84,6 +85,7 @@
 | **LANDR** | Web tool | Paid | Professional AI mastering | [landr.com](https://landr.com) |
 
 ---
+| **SunoPull 12-Stem & Humanizer** | Web tool | Free trial / $2.99 pack | 12-stem separation, de-shimmer (-32.8% shimmer), -14 LUFS mastering & local SHA-256 authorship proof | [sunopull.com/stem-splitter](https://sunopull.com/stem-splitter?utm_source=github&utm_medium=awesome_pr) |
 
 ## 🎤 AI Voice & Vocal Tools
 
