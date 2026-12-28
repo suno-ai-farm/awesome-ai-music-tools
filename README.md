@@ -32,6 +32,7 @@
 | **AIVA** | AI composition | Free tier | Classical, orchestral, film scoring | [aiva.ai](https://aiva.ai) |
 | **Soundraw** | AI beats | Free trial | Producers, background music | [soundraw.io](https://soundraw.io) |
 | **Boomy** | AI music creation | Free tier | Quick songs, NFT music | [boomy.com](https://boomy.com) |
+| **TributeSongGift** | Custom song gifts & lyric video | Yes (20s preview) | Personalized milestone gifts, 1080p lyric videos, printable QR posters | [tributesonggift.com](https://tributesonggift.com/) |
 
 ### Detailed Comparison: Suno vs Udio
 
