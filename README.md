@@ -27,6 +27,7 @@
 | **Suno AI** | Text-to-music | Yes (limited) | Full songs, vocals, production-quality output | [suno.com](https://suno.com/invite/@songaifarm) |
 | **Udio** | Text-to-music | Yes (limited) | High-fidelity audio, complex arrangements | [udio.com](https://udio.com) |
 | **Google Lyria** | Text-to-music | Limited | Google-powered generation | Google DeepMind |
+| **Lyria 4 Music** | Text-to-music & multi-turn edit | Free A/B demos + 5 starter credits | 48 kHz MP3/WAV, localized chorus & stem editing on Google lyria-4 API | [lyria4music.com](https://lyria4music.com/) |
 | **MusicGen (Meta)** | Open source | Free (run locally) | Developers, custom models | [github.com/facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) |
 | **Stable Audio** | Text-to-audio | Free tier | Sound effects, loops, stems | [stableaudio.com](https://stableaudio.com) |
 | **AIVA** | AI composition | Free tier | Classical, orchestral, film scoring | [aiva.ai](https://aiva.ai) |
