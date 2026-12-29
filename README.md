@@ -32,6 +32,7 @@
 | **AIVA** | AI composition | Free tier | Classical, orchestral, film scoring | [aiva.ai](https://aiva.ai) |
 | **Soundraw** | AI beats | Free trial | Producers, background music | [soundraw.io](https://soundraw.io) |
 | **Boomy** | AI music creation | Free tier | Quick songs, NFT music | [boomy.com](https://boomy.com) |
+| **SynthPulse** | Text-to-music | 100 starting credits | Generating a vocal track from lyrics and pairing it with cover art and short video scenes | [synthpulseai.com](https://synthpulseai.com/) |
 
 ### Detailed Comparison: Suno vs Udio
 
