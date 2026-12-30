@@ -141,6 +141,7 @@ If you want a single workflow that handles prompt generation, lyrics, song analy
 - [suno-prompt-engineering-guide](https://github.com/suno-ai-farm/suno-prompt-engineering-guide) — Master Suno prompt engineering
 - [awesome-suno-lyrics](https://github.com/suno-ai-farm/awesome-suno-lyrics) — Lyric templates for Suno
 - [awesome-suno-prompts](https://github.com/naqashmunir21/awesome-suno-prompts) — 1000+ curated Suno prompts
+- [ai-audio-provenance-benchmark-2026](https://github.com/VoxErase/ai-audio-provenance-benchmark-2026) — Open 120-clip AI music & hybrid-vocal provenance dataset (CC-BY-4.0) with a zero-dependency MIT Python CLI auditing C2PA JUMBF boxes, 16 kHz synthesis shelves, and ITU-R BS.1770-4 LUFS
 
 ---
 
