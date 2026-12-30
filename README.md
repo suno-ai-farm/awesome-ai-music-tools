@@ -80,6 +80,7 @@
 | **Spleeter (Deezer)** | Open source | Free | Fast stem separation | [github.com/deezer/spleeter](https://github.com/deezer/spleeter) |
 | **LALAL.AI** | Web tool | Free trial | Online stem separation | [lalal.ai](https://lalal.ai) |
 | **Moises** | Mobile/web | Free tier | Mobile stem separation, practice tracks | [moises.ai](https://moises.ai) |
+| **Get Vocal Remover** | Web tool | Free daily tier | Browser-based AI vocal removal and instrumental/stem splitting without signup | [getvocalremover.com](https://www.getvocalremover.com/) |
 | **eMastered** | Web tool | Paid | AI mastering | [emastered.com](https://emastered.com) |
 | **LANDR** | Web tool | Paid | Professional AI mastering | [landr.com](https://landr.com) |
 
